@@ -1,0 +1,35 @@
+
+========================================
+          BREW & BEAN CAFE
+             SUPPLIER INVOICE
+========================================
+
+Invoice Number: BB-1008
+Invoice Date: 12-12-2026
+
+SUPPLIER DETAILS
+----------------------------------------
+Supplier Name: Royal Bakery Supplies
+Address: Islamabad, Pakistan
+Contact: 0300-1234567
+
+INVOICE DETAILS
+----------------------------------------
+Product: Vanilla Syrup
+Quantity: 8
+Unit Price: PKR 700
+Subtotal: PKR 5600
+
+Tax (5%): PKR 280.00
+
+----------------------------------------
+TOTAL AMOUNT: PKR 5880.00
+----------------------------------------
+
+Payment Status: Pending
+Payment Method: Bank Transfer
+
+Invoice Type: SAMPLE / FAKE DATA
+
+Thank you for your business!
+========================================

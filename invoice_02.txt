@@ -1,0 +1,35 @@
+
+========================================
+          BREW & BEAN CAFE
+             SUPPLIER INVOICE
+========================================
+
+Invoice Number: BB-1002
+Invoice Date: 12-12-2026
+
+SUPPLIER DETAILS
+----------------------------------------
+Supplier Name: City Coffee Traders
+Address: Islamabad, Pakistan
+Contact: 0300-1234567
+
+INVOICE DETAILS
+----------------------------------------
+Product: Fresh Milk
+Quantity: 20
+Unit Price: PKR 250
+Subtotal: PKR 5000
+
+Tax (5%): PKR 250.00
+
+----------------------------------------
+TOTAL AMOUNT: PKR 5250.00
+----------------------------------------
+
+Payment Status: Pending
+Payment Method: Bank Transfer
+
+Invoice Type: SAMPLE / FAKE DATA
+
+Thank you for your business!
+========================================

@@ -1,0 +1,35 @@
+
+========================================
+          BREW & BEAN CAFE
+             SUPPLIER INVOICE
+========================================
+
+Invoice Number: BB-1015
+Invoice Date: 12-12-2026
+
+SUPPLIER DETAILS
+----------------------------------------
+Supplier Name: Premium Packaging Co.
+Address: Islamabad, Pakistan
+Contact: 0300-1234567
+
+INVOICE DETAILS
+----------------------------------------
+Product: Chocolate Syrup
+Quantity: 5
+Unit Price: PKR 850
+Subtotal: PKR 4250
+
+Tax (5%): PKR 212.50
+
+----------------------------------------
+TOTAL AMOUNT: PKR 4462.50
+----------------------------------------
+
+Payment Status: Pending
+Payment Method: Bank Transfer
+
+Invoice Type: SAMPLE / FAKE DATA
+
+Thank you for your business!
+========================================
